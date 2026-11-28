@@ -1,0 +1,452 @@
+sheet,row,col,text
+TableS1,61,1,"NOTE: no lineage adjustment within bowel lines. Marginal rows include 43 lines; published CCLE MSI-adjusted rows include 42 lines, excluding HUTU80 without a call. Ghandi 2019 inferred-MSI and inferred-MSS map to MSI-H and MSS. Cellosaurus (41 lines) and mutation-burden proxy (43 lines) are sensitivity analyses in Histology_MSI. The overlap-removed EMT adjustment is TNFA only (22 genes; GeneSet_overlap). Per-DRUG_ID rows use LN_IC50; full grid: Dual_GDSC2_screens."
+TableS2,1,1,"Supplementary Table S2. CCLE mass-spectrometry proteomics: NF-kB pathway proteins versus oxaliplatin LN_IC50 and pathway mRNA in the 40-line protein subset, with a same-subset sensitivity analysis (post-hoc). DepMap DoRothEA and CollecTRI RELA, NFKB1, RELB and NFKB2 ULM activities were scored on all 1,673 expression-profiled lines using the full 19,193-gene universe, then subset to each analysis; decoupler 2.2.0."
+TableS2,2,1,protein
+TableS2,2,2,n_vs_LNIC50
+TableS2,2,3,rho_vs_oxaliplatin_LNIC50
+TableS2,2,4,p_vs_LNIC50
+TableS2,2,5,n_vs_mRNA
+TableS2,2,6,rho_vs_mRNA
+TableS2,2,7,p_vs_mRNA
+TableS2,2,8,p_BH_vs_LNIC50
+TableS2,2,9,part_rho_lineage
+TableS2,2,10,part_p_lineage
+TableS2,2,11,part_p_BH_lineage_9proteins
+TableS2,14,1,Same-subset sensitivity analysis (post-hoc): NF-kB readouts versus oxaliplatin LN_IC50 in the 40-line CCLE protein subset and the remaining 32 lines of the 71-line expression cohort
+TableS2,16,1,feature
+TableS2,16,2,n_protein_subset
+TableS2,16,3,rho_protein_subset
+TableS2,16,4,p_protein_subset
+TableS2,16,5,n_remaining_32lines
+TableS2,16,6,rho_remaining_32lines
+TableS2,16,7,p_remaining_32lines
+TableS2,33,1,Notes
+TableS2,34,1,"Fisher z comparisons of correlations between the two subsets (exploratory, not corrected for multiple comparisons):"
+TableS2,40,1,Lineage composition: 40-line subset 24 Bowel / 16 Pancreas; 71-line expression cohort 43 Bowel / 28 Pancreas; remaining 32 lines 20 Bowel / 12 Pancreas.
+TableS2,41,1,"COLO205 (ACH-001039) has CCLE protein and LN_IC50 data but is absent from the DepMap 24Q4 expression matrix; transcriptomic correlations therefore use n = 39, and the remaining group comprises 32 of the 71 expression-profiled lines."
+TableS2,42,1,TNFAIP3 protein n = 33 in the 39-line subset
+TableS2,43,1,"for lines with duplicate CCLE measurements (SW948), the last column in the DepMap file was used"
+TableS2,44,1,40-line subset ModelIDs:
+TableS2,45,1,"ACH-000007 (LS513), ACH-000023 (PATU8988T), ACH-000042 (PANC0203), ACH-000114 (SU8686), ACH-000118 (HUPT3), ACH-000138 (CFPAC1), ACH-000155 (SW1990), ACH-000213 (HUPT4), ACH-000222 (ASPC1), ACH-000235 (PANC0403), ACH-000236 (SW1417), ACH-000243 (DANG), ACH-000265 (KP4), ACH-000281 (KP2), ACH-000347 (QGP1), ACH-000350 (COLO678), ACH-000400 (SKCO1), ACH-000403 (NCIH747), ACH-000421 (SW837), ACH-000491 (NCIH716), ACH-000532 (SNU61), ACH-000535 (BXPC3), ACH-000552 (HT29), ACH-000601 (MIAPACA2), ACH-000651 (SW620), ACH-000652 (SUIT2), ACH-000680 (SW948), ACH-000722 (SNUC1), ACH-000926 (HT55), ACH-000935 (MDST8), ACH-000943 (RKO), ACH-000957 (LS180), ACH-000958 (SW48), ACH-000963 (CCK81), ACH-000970 (SNUC5), ACH-000971 (HCT116), ACH-000985 (LS411N), ACH-000986 (HT115), ACH-000997 (HCT15), ACH-001039 (COLO205)"
+TableS2,47,1,NOTE: CFLAR (quantified in n = 2 lines) was not tested; the BH-adjusted p_BH_vs_LNIC50 family comprises the nine remaining quantified pathway proteins.
+Fig2a_3_SourceData,1,1,"Source data: 71-line pancreatic and bowel cohort, one row per cell line. Blank = not screened / not matched in that source."
+Fig2a_3_SourceData,2,1,"Sources: DepMap expression/lineage; DepMap DoRothEA and CollecTRI RELA, NFKB1, RELB and NFKB2 ULM activities were scored on all 1,673 expression-profiled lines using the full 19,193-gene universe, then subset to each analysis; decoupler 2.2.0. GDSC2 fitted 27Oct23: primary LN_IC50 and AUC are means over available DRUG_ID 1089/1806 curves. PRISM oxaliplatin AUC uses MTS010 when cross-screen duplicates are available, otherwise the performed choice. CTRPv2 oxaliplatin AUC: CTD^2. GLDS: GDSC2 276 agents / 71 lines, PRISM 1181 / 44, CTRPv2 405 / 65; oxaliplatin excluded from all GLDS matrices. Growth and EMT: columns O–P. Analytical values are unrounded."
+Fig2a_3_SourceData,4,1,DepMap_ID
+Fig2a_3_SourceData,4,2,Cell_line_name
+Fig2a_3_SourceData,4,3,OncotreeLineage
+Fig2a_3_SourceData,4,4,TNFA_NFKB_ssGSEA
+Fig2a_3_SourceData,4,5,RELA_ulm
+Fig2a_3_SourceData,4,6,LN_IC50_averaged_primary
+Fig2a_3_SourceData,4,7,LN_IC50_DRUG_ID_1089
+Fig2a_3_SourceData,4,8,LN_IC50_DRUG_ID_1806
+Fig2a_3_SourceData,4,9,GDSC2_AUC_oxaliplatin
+Fig2a_3_SourceData,4,10,PRISM_AUC_oxaliplatin
+Fig2a_3_SourceData,4,11,CTRPv2_AUC_oxaliplatin
+Fig2a_3_SourceData,4,12,GLDS_GDSC2
+Fig2a_3_SourceData,4,13,GLDS_PRISM
+Fig2a_3_SourceData,4,14,GLDS_CTRPv2
+Fig2a_3_SourceData,4,15,growth_rate
+Fig2a_3_SourceData,4,16,EMT_score
+Fig2a_3_SourceData,78,1,Fig. 3a: pooled lineage-adjusted correlations
+Fig2a_3_SourceData,79,1,screen
+Fig2a_3_SourceData,79,2,readout
+Fig2a_3_SourceData,79,3,n
+Fig2a_3_SourceData,79,4,k
+Fig2a_3_SourceData,79,5,df
+Fig2a_3_SourceData,79,6,rho
+Fig2a_3_SourceData,79,7,ci_low
+Fig2a_3_SourceData,79,8,ci_high
+Fig2a_3_SourceData,79,9,p
+Fig2b_LN_IC50,1,1,agent
+Fig2b_LN_IC50,1,2,class
+Fig2b_LN_IC50,1,3,signature
+Fig2b_LN_IC50,1,4,n
+Fig2b_LN_IC50,1,5,ρ
+Fig2b_LN_IC50,1,6,p
+Fig2b_LN_IC50,1,7,p_BH
+Fig2b_LN_IC50,1,8,BH_significant
+Fig2b_LN_IC50,1,9,part_rho_lineage
+Fig2b_LN_IC50,1,10,part_p_lineage
+Fig2b_LN_IC50,1,11,part_p_BH_lineage_22tests
+Fig2b_LN_IC50,24,1,"NOTE: lineage-adjusted partial Spearman (rank-residualized on lineage, Bowel reference; t p, df = n - 2 - k). Lineage-adjusted: 6/11 agents BH-significant for each signature (22-test family)."
+Fig4,149,1,GSE83129 patient-level block (per-patient means; primary analysis; CMS = majority call across the patient samples)
+SingleCell_GSE132465,49,1,NOTE
+SingleCell_GSE132465,50,1,"Dataset: Lee et al. 2020 (GSE132465, SMC cohort, GEO-processed release); Class=Tumor samples; 47,285 cells, 23 patients"
+SingleCell_GSE132465,51,1,"Cell-type mapping: Epithelial cells -> Epithelial (tumor); Stromal subtypes -> Fibroblasts/mesenchymal (myofibroblasts, stromal 1-3, pericytes, smooth muscle, enteric glial) or Endothelial (tip/stalk/lymphatic/proliferative ECs); Myeloids+Mast -> Myeloid/Mast; T cells (incl NK) -> T/NK; B cells (incl plasma) -> B/Plasma"
+SingleCell_GSE132465,52,1,"Signatures: TNFA 198/200 genes detected; anti-apoptotic 9/9; RELA DoRothEA A-C regulon: 223 activating targets in total, 221 detected and scored (AUCell is rank-based; 20 inhibitory targets excluded)"
+SingleCell_GSE132465,53,1,Per-cell scoring: AUCell (decoupler 2.2.0); pseudobulk ssGSEA: GSVA 2.0.0 on log1p-CPM per-patient pseudobulk
+AUC_sensitivity,1,1,"AUC sensitivity analysis (GDSC2, release 8.5, 27Oct23 fitting; 71 DepMap cohort lines)."
+AUC_sensitivity,2,1,"Motivation: fitted LN_IC50 for most lines exceeds the top tested oxaliplatin concentration, so IC50 values are extrapolated."
+AUC_sensitivity,3,1,"Conventions: duplicate DRUG_ID curves averaged per line (as in the primary analysis). Marginal p: t distribution, df = n-2."
+AUC_sensitivity,4,1,"Lineage-adjusted: Spearman ranks residualised on OncotreeLineage, p from t with df = n-2-k (same convention as primary analysis)."
+AUC_sensitivity,5,1,All p values are nominal unless labelled BH (Benjamini-Hochberg).
+AUC_sensitivity,6,1,A. Oxaliplatin test ranges and extrapolation (per DRUG_ID)
+AUC_sensitivity,7,1,"Median LN_IC50 = 4.72 (~113 uM), ~6x the higher top concentration; max = 9.05 (~8,500 uM). Curve fit quality is good (median RMSE 0.07, max 0.5); the issue is range, not fit."
+AUC_sensitivity,8,1,DRUG_ID
+AUC_sensitivity,8,2,MAX_CONC (uM)
+AUC_sensitivity,8,3,Test range (uM)
+AUC_sensitivity,8,4,n lines
+AUC_sensitivity,8,5,n lines with LN_IC50 > ln(MAX_CONC)
+AUC_sensitivity,8,6,Fraction extrapolated
+AUC_sensitivity,11,7,Columns E/F refer to the ln(10 uM) threshold; for the ln(20 uM) threshold: 57 of 71 lines (fraction 0.803).
+AUC_sensitivity,12,1,B. Oxaliplatin associations: LN_IC50 vs AUC (marginal and lineage-adjusted)
+AUC_sensitivity,14,1,Measure
+AUC_sensitivity,14,2,Signature
+AUC_sensitivity,14,3,n
+AUC_sensitivity,14,4,Spearman rho
+AUC_sensitivity,14,5,p (marginal)
+AUC_sensitivity,14,6,Lineage-adj. rho
+AUC_sensitivity,14,7,p (lineage-adj.)
+AUC_sensitivity,21,1,"Within-lineage Spearman, GDSC2 AUC:"
+AUC_sensitivity,22,1,Lineage
+AUC_sensitivity,22,2,n
+AUC_sensitivity,22,3,Signature
+AUC_sensitivity,22,4,rho
+AUC_sensitivity,22,5,p
+AUC_sensitivity,29,1,"C. 22-test AUC drug panel: 11 agents x {TNFA/NF-kB ssGSEA, anti-apoptotic 9-gene}, BH-corrected within the single 22-test family (11 agents x 2 signatures), marginal and lineage-adjusted"
+AUC_sensitivity,31,1,Agent
+AUC_sensitivity,31,2,Signature
+AUC_sensitivity,31,3,n
+AUC_sensitivity,31,4,Spearman rho
+AUC_sensitivity,31,5,p (marginal)
+AUC_sensitivity,31,6,p_BH (marginal)
+AUC_sensitivity,31,7,Lineage-adj. rho
+AUC_sensitivity,31,8,p (lineage-adj.)
+AUC_sensitivity,31,9,p_BH (lineage-adj.)
+AUC_sensitivity,31,10,"Fisher-z 95% CI low (lineage-adj., k = 1)"
+AUC_sensitivity,31,11,"Fisher-z 95% CI high (lineage-adj., k = 1)"
+AUC_sensitivity,54,1,"BH-significant rows (p_BH < 0.05, single 22-test family): marginal - 10/22 rows (TNFA/NF-kB ssGSEA 4/11 agents, anti-apoptotic 6/11 agents)."
+AUC_sensitivity,55,1,Lineage-adjusted - 0/22 rows significant. All positive-direction associations favour higher NF-kB/anti-apoptotic activity = higher AUC = resistance.
+AUC_sensitivity,56,1,D. Capped-LN_IC50 sensitivity (transparency only; NOT interpretable as drug sensitivity)
+AUC_sensitivity,58,1,Cap
+AUC_sensitivity,58,2,DRUG_ID
+AUC_sensitivity,58,3,Lines tied at cap (of 71)
+AUC_sensitivity,58,4,Signature
+AUC_sensitivity,58,5,Spearman rho
+AUC_sensitivity,58,6,p (marginal)
+AUC_sensitivity,58,7,Lineage-adj. rho
+AUC_sensitivity,58,8,p (lineage-adj.)
+AUC_sensitivity,65,1,"Note: 57-65 of 71 lines are tied at the cap, so these correlations are driven by the few uncapped lines and do not measure drug sensitivity. Reported for transparency only."
+Replication_platforms,1,1,endpoint
+Replication_platforms,1,2,scope
+Replication_platforms,1,3,signature
+Replication_platforms,1,4,adjustment
+Replication_platforms,1,5,n
+Replication_platforms,1,6,spearman_rho
+Replication_platforms,1,7,ci95_low
+Replication_platforms,1,8,ci95_high
+Replication_platforms,1,9,p
+Replication_platforms,46,1,DATA RELEASES
+Replication_platforms,47,1,GDSC2: fitted release 8.5 (27Oct23); 71 cohort lines = 43 Bowel + 28 Pancreas
+Replication_platforms,48,1,"PRISM: Repurposing 19Q4 secondary screen (figshare 20237739, MTS010); 42/71 lines matched = 19 Bowel + 23 Pancreas"
+Replication_platforms,49,1,"CTRPv2: CTD^2 AUC matrix, DepMap custom download; 65/71 lines matched = 37 Bowel + 28 Pancreas; oxaliplatin n=64"
+Replication_platforms,50,1,"CI: Fisher z, SE = 1/sqrt(n-k-3); approximate for Spearman rho"
+GLDS,1,1,platform
+GLDS,1,2,definition
+GLDS,1,3,signature
+GLDS,1,4,adjustment
+GLDS,1,5,n
+GLDS,1,6,spearman_rho
+GLDS,1,7,ci95_low
+GLDS,1,8,ci95_high
+GLDS,1,9,p
+GLDS,2,1,GDSC2
+GLDS,2,2,PC1 of the correlation matrix of sample-SD-standardized LN_IC50 across 276 GDSC2 agents with >=80% coverage among the 71 response-available cohort lines; DRUG_IDs 1089 and 1806 excluded; missing imputed with drug mean; oriented higher = more resistant.
+GLDS,3,1,PRISM
+GLDS,3,2,"PC1 of the correlation matrix of inverse-normal-rank AUC across 1181 PRISM compounds with >=80% coverage among 44 matched cohort lines; ranks r/(n_observed+1); MTS010 preferred for every cross-screen compound–line duplicate when present, otherwise performed choice; all identified oxaliplatin entries excluded; missing imputed at 0; oriented higher = more resistant."
+GLDS,4,1,CTRP
+GLDS,4,2,PC1 of the correlation matrix of inverse-normal-rank AUC across 405 CTRPv2 CTD^2 compounds with >=80% coverage among 65 matched cohort lines; ranks r/(n_observed+1); oxaliplatin excluded; missing imputed at 0; oriented higher = more resistant.
+Dual_GDSC2_screens,1,1,"GDSC2 dual oxaliplatin screens (DRUG_ID 1089, n=71; DRUG_ID 1806, n=65). Partial Spearman: rank-residualized; p with df = n - 2 - k. GLDS = GDSC2 drug-response latent factor (276 agents, both oxaliplatin screens excluded)."
+Dual_GDSC2_screens,3,1,screen
+Dual_GDSC2_screens,3,2,endpoint
+Dual_GDSC2_screens,3,3,signature
+Dual_GDSC2_screens,3,4,adjustment
+Dual_GDSC2_screens,3,5,n
+Dual_GDSC2_screens,3,6,spearman_rho
+Dual_GDSC2_screens,3,7,p_df_n2
+Dual_GDSC2_screens,3,8,p_df_n2_k
+Dual_GDSC2_screens_cross,1,1,Cross-screen concordance in the 65 shared cohort lines.
+Dual_GDSC2_screens_cross,3,1,metric
+Dual_GDSC2_screens_cross,3,2,n_shared
+Dual_GDSC2_screens_cross,3,3,spearman_rho
+Dual_GDSC2_screens_cross,3,4,p
+CTRP_panel,1,1,agent
+CTRP_panel,1,2,signature
+CTRP_panel,1,3,adjustment
+CTRP_panel,1,4,n
+CTRP_panel,1,5,spearman_rho
+CTRP_panel,1,6,ci95_low
+CTRP_panel,1,7,ci95_high
+CTRP_panel,1,8,p
+CTRP_panel,1,9,p_BH
+CTRP_panel,34,1,NOTE
+CTRP_panel,35,1,"BH correction within the panel, per adjustment family (8 agents x 2 signatures = 16 tests)"
+CTRP_panel,36,1,"Unavailable in CTRPv2: Cisplatin, Irinotecan, Palbociclib"
+CTRP_panel,37,1,"CTRPv2 CTD^2 AUC matrix, DepMap custom download; rank-based use only"
+CollecTRI_sensitivity,1,1,"CollecTRI (decoupler ulm) RELA/NFKB1 activity vs DoRothEA RELA ulm and oxaliplatin LN_IC50, DepMap 71-line cohort. Lineage-adjusted: rank-residualized (k=1). DepMap DoRothEA and CollecTRI RELA, NFKB1, RELB and NFKB2 ULM activities were scored on all 1,673 expression-profiled lines using the full 19,193-gene universe, then subset to each analysis; decoupler 2.2.0."
+CollecTRI_sensitivity,3,1,comparison
+CollecTRI_sensitivity,3,2,n
+CollecTRI_sensitivity,3,3,spearman_rho
+CollecTRI_sensitivity,3,4,p
+Regulons,1,1,DoRothEA A–C and CollecTRI RELA/NFKB1 regulons; decoupler 2.2.0; retrieved 15 Nov 2026.
+Regulons,2,1,"DoRothEA weight = signed mode of regulation / confidence divisor (A:1, B:2, C:3). CollecTRI weight = signed mode of regulation; confidence not provided by this endpoint. Sign = sign(weight)."
+Regulons,4,1,resource
+Regulons,4,2,source
+Regulons,4,3,target
+Regulons,4,4,sign
+Regulons,4,5,weight
+Regulons,4,6,confidence
+TF_activity_statistics,1,1,"NF-κB family TF statistics in DepMap. Supports Results (protein and dependency); Supplementary Methods S3. DepMap DoRothEA and CollecTRI RELA, NFKB1, RELB and NFKB2 ULM activities were scored on all 1,673 expression-profiled lines using the full 19,193-gene universe, then subset to each analysis; decoupler 2.2.0."
+TF_activity_statistics,3,1,"A. DoRothEA TF activity vs oxaliplatin LN_IC50 (n = 71, BH across the four TFs)"
+TF_activity_statistics,4,1,feature
+TF_activity_statistics,4,2,n
+TF_activity_statistics,4,3,ρ
+TF_activity_statistics,4,4,p
+TF_activity_statistics,4,5,p_BH
+TF_activity_statistics,4,6,analysis
+TF_activity_statistics,10,1,"B. CRISPR Chronos dependency vs LN_IC50 (n = 58, BH across the two TFs)"
+TF_activity_statistics,11,1,feature
+TF_activity_statistics,11,2,n
+TF_activity_statistics,11,3,ρ
+TF_activity_statistics,11,4,p
+TF_activity_statistics,11,5,p_BH
+TF_activity_statistics,11,6,analysis
+TF_activity_statistics,15,1,"C. Lineage-adjusted partial Spearman (rank-residualized on lineage, Bowel reference; BH family = 4 TFs)"
+TF_activity_statistics,16,1,feature
+TF_activity_statistics,16,2,n
+TF_activity_statistics,16,3,part_rho
+TF_activity_statistics,16,4,part_p
+TF_activity_statistics,16,5,part_p_BH
+TF_activity_statistics,16,6,analysis
+TF_activity_statistics,22,1,"D. Lineage-adjusted partial Spearman, CRISPR Chronos dependency (n = 58; BH family = 2)"
+TF_activity_statistics,23,1,feature
+TF_activity_statistics,23,2,n
+TF_activity_statistics,23,3,part_rho
+TF_activity_statistics,23,4,part_p
+TF_activity_statistics,23,5,part_p_BH
+TF_activity_statistics,23,6,analysis
+TF_activity_statistics,27,1,"E. Signature activity vs RELA CRISPR dependency (Spearman, n = 58 lines with RELA dependency data; Supplementary Methods S3 and S5)"
+TF_activity_statistics,28,1,feature
+TF_activity_statistics,28,2,n
+TF_activity_statistics,28,3,rho
+TF_activity_statistics,28,4,p
+TF_activity_statistics,28,5,analysis
+TF_activity_statistics,31,1,"F. Lineage-adjusted partial Spearman (rank-based, Pancreas indicator, k = 1), signature activity vs RELA CRISPR dependency (n = 58)"
+TF_activity_statistics,32,1,feature
+TF_activity_statistics,32,2,n
+TF_activity_statistics,32,3,part_rho
+TF_activity_statistics,32,4,part_p
+TF_activity_statistics,32,5,analysis
+SourceData_RELA_dependency,1,1,ModelID
+SourceData_RELA_dependency,1,2,RELA_CRISPR_dependency
+SourceData_RELA_dependency,1,3,LN_IC50
+RPPA_pS536,1,1,endpoint
+RPPA_pS536,1,2,adjustment
+RPPA_pS536,1,3,n
+RPPA_pS536,1,4,spearman_rho
+RPPA_pS536,1,5,ci95_low
+RPPA_pS536,1,6,ci95_high
+RPPA_pS536,1,7,p
+RPPA_pS536,12,1,No total-p65 antibody is present in this release
+Positive_controls,1,1,Positive-control analyses: SLFN11 expression vs drug response and KRAS/BRAF hotspot mutation vs trametinib response (71-line pancreatic and bowel cohort).
+Positive_controls,2,1,"Sources: GDSC2 fitted LN_IC50 (27Oct23; duplicate curves averaged per line), PRISM secondary-screen AUC, CTRPv2 AUC (CTD^2); SLFN11 mRNA from DepMap OmicsExpression (log2 TPM + 1). Direction conventions are given per screen. PRISM compound–line AUC is the mean across screens; MTS010 preference applies to GLDS, not these controls."
+Positive_controls,4,1,"SLFN11 expression summary (SLFN11 (91607), log2(TPM + 1), 71-line cohort)"
+Positive_controls,17,12,no
+Positive_controls,20,12,no
+Positive_controls,22,12,no
+Positive_controls,23,12,no
+Positive_controls,27,12,no
+GSE28702_lesion,8,1,NOTE
+GSE28702_lesion,9,1,E-GEOD-28702 ArrayExpress sdrf: lesion Primary 56 / Metastasis 27; MWU = Mann-Whitney U
+CPTAC_tumor_normal,50,1,"NOTE: in PDAC the composition-adjusted tissue effect is not detectable once patient pairing is modelled (68 of 83 normals are from matched patients); the unadjusted elevation is present within patients. In COAD the adjusted elevation is robust to pairing. Paired phospho-site comparisons (PDAC S45 n=26, S203 n=21, S338 n=15; COAD S238 n=24) were all non-significant (signed-rank p = 0.17, 0.076, 0.21, 0.41)."
+MeanRank_sensitivity,12,1,Interpretation: GSVA ssGSEA and mean-rank scores agree (rho >= 0.97 in every cohort); no response, subtype or composition conclusion changes.
+Replication_summary,1,1,Forest-plot source data; verified TP53 classification
+Replication_summary,2,1,analysis
+Replication_summary,2,2,biomarker
+Replication_summary,2,3,screen
+Replication_summary,2,4,agent
+Replication_summary,2,5,metric
+Replication_summary,2,6,adjustment
+Replication_summary,2,7,n
+Replication_summary,2,8,k
+Replication_summary,2,9,df
+Replication_summary,2,10,rho
+Replication_summary,2,11,p
+Replication_summary,2,12,ci_low
+Replication_summary,2,13,ci_high
+Replication_summary,2,14,used_lines
+Replication_summary,2,15,status
+Replication_summary,2,16,agent_class
+Replication_summary,65,1,Descriptive Q and I-squared; shared lines are not independent
+Replication_summary,66,1,biomarker
+Replication_summary,66,2,agent
+Replication_summary,66,3,adjustment
+Replication_summary,66,4,gdsc_endpoint
+Replication_summary,66,5,ctrp_source
+Replication_summary,66,6,n_screens
+Replication_summary,66,7,Q
+Replication_summary,66,8,df
+Replication_summary,66,9,p_Q
+Replication_summary,66,10,I_squared
+Replication_summary,66,11,note
+RPPA_pancancer,1,1,Pan-cancer p65 S536 controls; one 10-test BH family
+RPPA_pancancer,2,1,analysis
+RPPA_pancancer,2,2,readout
+RPPA_pancancer,2,3,adjustment
+RPPA_pancancer,2,4,expected_direction
+RPPA_pancancer,2,5,family
+RPPA_pancancer,2,6,n
+RPPA_pancancer,2,7,k
+RPPA_pancancer,2,8,df
+RPPA_pancancer,2,9,rho
+RPPA_pancancer,2,10,p
+RPPA_pancancer,2,11,ci_low
+RPPA_pancancer,2,12,ci_high
+RPPA_pancancer,2,13,used_lines
+RPPA_pancancer,2,14,status
+RPPA_pancancer,2,15,p_BH
+RPPA_pancancer,2,16,expected_direction_observed
+RPPA_pancancer,2,17,decision_positive
+GLDS_definitions,1,1,General drug sensitivity: definition comparisons
+GLDS_definitions,2,1,Higher GLDS indicates greater resistance. Fixed eligible compounds exclude oxaliplatin.
+GLDS_definitions,3,1,TNFA/NF-κB and anti-apoptotic scores use ssGSEA; RELA uses ULM activity.
+GLDS_definitions,4,1,Spearman correlations use average ranks. Partial correlations residualize ranks on an intercept and ranked covariates.
+GLDS_definitions,5,1,Correlation confidence limits use Fisher z with standard error 1/sqrt(n-k-3); p values use a two-sided t test with n-2-k degrees of freedom.
+GLDS_definitions,7,1,A. Signature versus GLDS
+GLDS_definitions,8,1,"BH adjustment is applied to the three readouts within each screen, GLDS definition and adjustment; marginal models have k=0 and lineage-adjusted models k=1."
+GLDS_definitions,9,1,Screen
+GLDS_definitions,9,2,GLDS definition
+GLDS_definitions,9,3,Readout
+GLDS_definitions,9,4,Adjustment
+GLDS_definitions,9,5,Eligible compounds
+GLDS_definitions,9,6,Used lines
+GLDS_definitions,9,7,Covariates
+GLDS_definitions,9,8,Degrees of freedom
+GLDS_definitions,9,9,Spearman rho
+GLDS_definitions,9,10,95% CI lower
+GLDS_definitions,9,11,95% CI upper
+GLDS_definitions,9,12,Two-sided p
+GLDS_definitions,9,13,BH p across three readouts
+GLDS_definitions,59,1,B. Cross-screen GLDS agreement
+GLDS_definitions,60,1,"Each comparison uses its own pair of screens and shared lines, not the three-screen intersection. No multiplicity adjustment is applied."
+GLDS_definitions,61,1,First screen
+GLDS_definitions,61,2,First GLDS definition
+GLDS_definitions,61,3,Second screen
+GLDS_definitions,61,4,Second GLDS definition
+GLDS_definitions,61,5,Used lines
+GLDS_definitions,61,6,Covariates
+GLDS_definitions,61,7,Degrees of freedom
+GLDS_definitions,61,8,Spearman rho
+GLDS_definitions,61,9,95% CI lower
+GLDS_definitions,61,10,95% CI upper
+GLDS_definitions,61,11,Two-sided p
+GLDS_definitions,83,1,C. Line-bootstrap and compound split-half stability
+GLDS_definitions,84,1,"Each bootstrap samples n lines with replacement and refits normalization, imputation and PCA or median; comparison retains duplicate sampled line occurrences."
+GLDS_definitions,85,1,Bootstrap PCA signs are aligned to original scores; median signs are not flipped. Each split-half PCA is independently oriented toward resistance without forcing positive agreement.
+GLDS_definitions,86,1,"Eligible compounds are fixed. Zero-variance columns contribute zero and are omitted only from the PCA eigensystem, not from the median."
+GLDS_definitions,87,1,"Reported percentile ranges describe the resampling distribution, not population-correlation confidence intervals."
+GLDS_definitions,88,1,Line bootstraps include preprocessing uncertainty conditional on eligible compounds. Compound splits assess eligible-subset dependence; neither evaluates the initial coverage filter.
+GLDS_definitions,89,1,Screen
+GLDS_definitions,89,2,GLDS definition
+GLDS_definitions,89,3,Used lines
+GLDS_definitions,89,4,Fixed eligible compounds
+GLDS_definitions,89,5,Random seed
+GLDS_definitions,89,6,Requested bootstraps
+GLDS_definitions,89,7,Valid bootstraps
+GLDS_definitions,89,8,Bootstrap median rho
+GLDS_definitions,89,9,Bootstrap rho 2.5th percentile
+GLDS_definitions,89,10,Bootstrap rho 97.5th percentile
+GLDS_definitions,89,11,Bootstrap PCA sign alignments
+GLDS_definitions,89,12,Distinct sampled lines median
+GLDS_definitions,89,13,Distinct sampled lines 2.5th percentile
+GLDS_definitions,89,14,Distinct sampled lines 97.5th percentile
+GLDS_definitions,89,15,Bootstrap samples with zero-variance columns
+GLDS_definitions,89,16,Maximum zero-variance columns per bootstrap
+GLDS_definitions,89,17,Requested compound splits
+GLDS_definitions,89,18,Valid compound splits
+GLDS_definitions,89,19,First-half compounds
+GLDS_definitions,89,20,Second-half compounds
+GLDS_definitions,89,21,Split-half median rho
+GLDS_definitions,89,22,Split-half rho 2.5th percentile
+GLDS_definitions,89,23,Split-half rho 97.5th percentile
+GLDS_definitions,89,24,Spearman–Brown of median rho
+GLDS_definitions,89,25,Half fits with zero-variance columns
+GLDS_definitions,99,1,C. PCA diagnostics
+GLDS_definitions,100,1,"PCA diagnostics apply only to PCA, not median definitions."
+GLDS_definitions,101,1,Response matrix
+GLDS_definitions,101,2,Used lines
+GLDS_definitions,101,3,Eligible compounds
+GLDS_definitions,101,4,PC1 variance fraction
+GLDS_definitions,101,5,PC1/PC2 eigenvalue ratio
+GLDS_definitions,107,1,D. Oxaliplatin associations adjusted for GLDS and lineage
+GLDS_definitions,108,1,GDSC2; all models include GLDS and lineage (k=2). No multiplicity adjustment is applied.
+GLDS_definitions,109,1,Oxaliplatin endpoint
+GLDS_definitions,109,2,GLDS definition
+GLDS_definitions,109,3,Readout
+GLDS_definitions,109,4,Adjustment
+GLDS_definitions,109,5,Used lines
+GLDS_definitions,109,6,Covariates
+GLDS_definitions,109,7,Degrees of freedom
+GLDS_definitions,109,8,Spearman rho
+GLDS_definitions,109,9,95% CI lower
+GLDS_definitions,109,10,95% CI upper
+GLDS_definitions,109,11,Two-sided p
+GLDS_definitions,123,1,E. Anti-apoptotic scores
+GLDS_definitions,124,1,GSVA 2.0.0 ssGSEA scores as in Fig2a_3_SourceData. All 71 lines have matched scores.
+GLDS_definitions,125,1,DepMap ModelID
+GLDS_definitions,125,2,Cell-line name
+GLDS_definitions,125,3,Lineage
+GLDS_definitions,125,4,Anti-apoptotic 9-gene ssGSEA score
+Phenotype_agreement,1,1,Oxaliplatin phenotype resolution and cross-screen phenotype agreement
+Phenotype_agreement,2,1,"Descriptive comparison of how well each screen resolves oxaliplatin response within its tested range, and of pairwise phenotype agreement in shared cohort lines."
+Phenotype_agreement,3,1,Spearman correlations use average ranks; confidence limits use Fisher z with standard error 1/sqrt(n-3); p values are two-sided. No multiplicity adjustment is applied.
+Phenotype_agreement,4,1,All quantities are computed in the shared cohort lines of each pair.
+Phenotype_agreement,6,1,A. Oxaliplatin response resolution per screen
+Phenotype_agreement,7,1,Screen
+Phenotype_agreement,7,2,Endpoint
+Phenotype_agreement,7,3,Quantity
+Phenotype_agreement,7,4,Definition
+Phenotype_agreement,7,5,Note
+Phenotype_agreement,7,6,Lines
+Phenotype_agreement,7,7,Within-range count
+Phenotype_agreement,7,8,Within-range fraction
+Phenotype_agreement,7,9,Top-dose viability median
+Phenotype_agreement,7,10,Top-dose viability Q25
+Phenotype_agreement,7,11,Top-dose viability Q75
+Phenotype_agreement,7,12,Top-dose viability P5
+Phenotype_agreement,7,13,Top-dose viability P95
+Phenotype_agreement,7,14,Top-dose viability <= 0.5
+Phenotype_agreement,7,15,Top-dose viability <= 0.7
+Phenotype_agreement,7,16,Viability curves evaluable
+Phenotype_agreement,7,17,Viability curves not evaluable
+Phenotype_agreement,7,18,AUC median
+Phenotype_agreement,7,19,AUC Q25
+Phenotype_agreement,7,20,AUC Q75
+Phenotype_agreement,7,21,AUC IQR
+Phenotype_agreement,7,22,AUC minimum
+Phenotype_agreement,7,23,AUC maximum
+Phenotype_agreement,7,24,AUC SD
+Phenotype_agreement,7,25,AUC IQR/median
+Phenotype_agreement,20,1,GDSC2 viability at the highest tested concentration is not derivable from the public fitted-parameter data.
+Phenotype_agreement,21,1,"PRISM top-dose viability evaluates each line fitted four-parameter logistic (lower limit, upper limit, slope, EC50) at 10.2704 uM; no curve had a missing needed parameter."
+Phenotype_agreement,22,1,CTRPv2 original apparent EC50 <= 66 uM is a secondary quantity: EC50 is a half-maximal-effect concentration and can lie within range for curves that never reach 50% viability.
+Phenotype_agreement,24,1,B. Pairwise oxaliplatin phenotype agreement
+Phenotype_agreement,25,1,Block
+Phenotype_agreement,25,2,First measure
+Phenotype_agreement,25,3,Second measure
+Phenotype_agreement,25,4,n
+Phenotype_agreement,25,5,Spearman rho
+Phenotype_agreement,25,6,95% CI lower
+Phenotype_agreement,25,7,95% CI upper
+Phenotype_agreement,25,8,Two-sided p
+Phenotype_agreement,25,9,Note
+Phenotype_agreement,66,1,C. MDM2-inhibitor phenotype agreement
+Phenotype_agreement,67,1,Block
+Phenotype_agreement,67,2,First measure
+Phenotype_agreement,67,3,Second measure
+Phenotype_agreement,67,4,n
+Phenotype_agreement,67,5,Spearman rho
+Phenotype_agreement,67,6,95% CI lower
+Phenotype_agreement,67,7,95% CI upper
+Phenotype_agreement,67,8,Two-sided p
+Phenotype_agreement,67,9,Note

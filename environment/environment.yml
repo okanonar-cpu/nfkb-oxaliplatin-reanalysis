@@ -1,0 +1,27 @@
+name: nfkb-reanalysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.13
+  - r-base=4.4.2
+  - uv
+  - make
+  - c-compiler
+  - cxx-compiler
+  - fortran-compiler
+  - pkg-config
+  - imagemagick
+  - fontconfig
+  - libcurl
+  - curl
+  - poppler=24.02.0
+  - libxml2
+  - openssl
+  - zlib
+  - bzip2
+  - xz
+  - zstd
+  - icu
+# Install the complete hashed Python closure separately:
+# uv pip sync --python "$(which python)" --require-hashes environment/requirements.lock
+# Restore the pinned R closure with environment/restore.R; see README.

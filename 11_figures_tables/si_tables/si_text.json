@@ -1,0 +1,69 @@
+{
+ "title": "Basal transcriptomic NF-κB activity is not a consistent marker of oxaliplatin resistance across drug screens and varies with composition in tumor tissue",
+ "leg": [
+  [
+   {
+    "t": "Supplementary Fig. S1. TP53 mutation class and NF-κB activity.",
+    "b": true
+   },
+   {
+    "t": " ",
+    "b": false
+   },
+   {
+    "t": "a",
+    "b": true
+   },
+   {
+    "t": " Missense TP53 mutations in TCGA PAAD and COADREAD by protein position, with the seven hotspot alleles marked. ",
+    "b": false
+   },
+   {
+    "t": "b",
+    "b": true
+   },
+   {
+    "t": " NF-κB signature by TP53 class in TCGA PAAD (172 patients) and COADREAD (532 patients) with tumor TP53 sequencing; coefficients from purity-adjusted (PAAD) and purity- and subtype-adjusted (COADREAD) linear models are given in the text and Supplementary Table S3. ",
+    "b": false
+   },
+   {
+    "t": "c",
+    "b": true
+   },
+   {
+    "t": " NF-κB signature by TP53 class in the 141 expression-profiled DepMap pancreatic and bowel lines (Kruskal–Wallis test). In b and c, horizontal lines show medians and vertical lines interquartile ranges; scores are not comparable across platforms.",
+    "b": false
+   }
+  ],
+  [
+   {
+    "t": "Supplementary Table S1. Robustness of the GDSC2 oxaliplatin association.",
+    "b": true
+   },
+   {
+    "t": " Spearman and partial Spearman correlations of the three NF-κB readouts with oxaliplatin ln IC50 after adjustment for growth rate, EMT score and lineage, alone and jointly; after removing genes shared with the EMT set (signature only); after excluding non-adenocarcinoma lines; with the MSI proxy in bowel lines; with CollecTRI regulons; and for each GDSC2 screen separately. n, number of covariates k, ρ, 95% CI and p (df = n − 2 − k) are given for each row.",
+    "b": false
+   }
+  ],
+  [
+   {
+    "t": "Supplementary Table S2. NF-κB pathway proteins and oxaliplatin response in CCLE proteomics.",
+    "b": true
+   },
+   {
+    "t": " Spearman correlations of total protein abundance (CCLE TMT proteomics) of nine NF-κB pathway proteins (RELA, NFKB1, RELB, NFKB2, NFKBIA, BIRC2, XIAP, BCL2L1, TNFAIP3) with oxaliplatin ln IC50 and with the corresponding mRNA, marginally and adjusted for lineage, with Benjamini–Hochberg-adjusted p values across the nine proteins; CFLAR was quantified in too few lines to be tested. A post-hoc block compares the transcriptomic readouts in the lines with protein data with the remaining lines of the cohort.",
+    "b": false
+   }
+  ],
+  [
+   {
+    "t": "Supplementary Table S3. Specificity of TP53-class associations in TCGA.",
+    "b": true
+   },
+   {
+    "t": " Coefficients (HC3-robust standard errors) of hotspot missense, other missense and truncating TP53 classes relative to wild-type, for the NF-κB signature and five comparison signatures (anti-apoptotic set, MYC_TARGETS_V1, BILE_ACID_METABOLISM, SPERMATOGENESIS, PANCREAS_BETA_CELLS), from linear models adjusted for ESTIMATE purity in PAAD (172 TP53-sequenced patients) and for purity and TCGA molecular subtype in COADREAD (419 patients). p values are Benjamini–Hochberg-adjusted within each cohort × signature panel (three tests).",
+    "b": false
+   }
+  ]
+ ]
+}

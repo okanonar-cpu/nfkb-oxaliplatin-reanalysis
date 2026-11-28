@@ -1,0 +1,7 @@
+# Python 3.13 environment for the figure and SI-table scripts (separate from environment/)
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+openpyxl==3.1.5
+Pillow==12.3.0

@@ -1,0 +1,3 @@
+# Bioconductor 3.20's bundled BLOSC predates GCC 15/16's C23 default.
+# Choose the pre-C23 C standard explicitly; do not patch package sources.
+CFLAGS += -std=gnu17

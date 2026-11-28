@@ -1,0 +1,8 @@
+{
+  "name": "nfkb-oxaliplatin-figures-tables",
+  "private": true,
+  "description": "Node dependency for building Supplementary_Information.docx (si_tables/build_si.js)",
+  "dependencies": {
+    "docx": "9.8.1"
+  }
+}

@@ -1,0 +1,21 @@
+# Inputs and generated outputs (not part of the repository)
+data/
+work/
+inputs/
+out/
+Supplementary_Data.xlsx
+score_sc.R
+score_E.R
+score_shapley.R
+03_specificity_glds/*.pkl
+03_specificity_glds/frozen_inputs.json
+03_specificity_glds/comparisons.json
+03_specificity_glds/stability*.json
+03_specificity_glds/stability_*_replicates.npz
+# Environments
+rlib/
+bootstrap/
+.venv/
+11_figures_tables/.venv/
+11_figures_tables/node_modules/
+__pycache__/
