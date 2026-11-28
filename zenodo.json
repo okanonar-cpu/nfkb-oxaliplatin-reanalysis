@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "nfkb-oxaliplatin-reanalysis: code for the reanalysis of NF-κB activity and oxaliplatin response in pancreatic and bowel cancer",
+  "description": "<p>Code that reproduces every result of the article and its Supplementary Data from checksum-verified public inputs (DepMap, GDSC2, PRISM, CTRPv2, GEO, TCGA, CPTAC and annotation sources). The workflow (run_all.sh) downloads and verifies the inputs, runs all analyses in a locked Python and R environment and assembles the Supplementary Data workbook. Input data are not redistributed and remain under their providers' terms. See README.md for setup and reproducibility notes.</p>",
+  "creators": [
+    {
+      "name": "Onar, Okan",
+      "affiliation": "Department of Biology, Faculty of Science, Ankara University, Ankara, Turkey",
+      "orcid": "0000-0003-4197-527X"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "NF-kB",
+    "oxaliplatin",
+    "drug resistance",
+    "colorectal cancer",
+    "pancreatic cancer",
+    "pharmacogenomics",
+    "drug sensitivity screens",
+    "tumor microenvironment",
+    "single-cell RNA sequencing",
+    "reproducible research"
+  ],
+  "language": "eng"
+}
